@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use OrthologFinder, please cite it and the external tools used in your run."
+type: software
+title: "OrthologFinder: Comparative Genomics and Ortholog Detection Toolkit"
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+authors:
+  - family-names: "Göçmen"
+    given-names: "Alperen"
+    affiliation: "Uşak University, Department of Molecular Biology and Genetics"
+keywords:
+  - bioinformatics
+  - comparative genomics
+  - orthology
+  - reciprocal best hit
+# Add after publication: repository-code, doi, orcid

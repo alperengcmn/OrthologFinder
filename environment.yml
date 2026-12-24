@@ -1,0 +1,14 @@
+# conda env create -f environment.yml
+name: orthologfinder
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - blast        # optional
+  - mafft        # optional
+  - fasttree     # optional
+  - pip:
+      - .

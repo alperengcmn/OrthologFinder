@@ -1,0 +1,27 @@
+family	scenario
+F01	single copy in every species
+F02	single copy in every species
+F03	single copy in every species
+F04	single copy in every species
+F05	single copy in every species
+F06	single copy in every species
+F07	single copy in every species
+F08	single copy in every species
+F09	single copy in every species
+F10	single copy in every species
+F11	single copy in every species
+F12	single copy in every species
+F13	recent duplication in alpha
+F14	independent recent duplications in alpha and beta
+F15	duplication before all speciations; both copies kept everywhere
+F16	ancient duplication with reciprocal loss: alpha keeps a, beta keeps b
+F17	identical duplicates in beta
+F18	beta gene truncated to 35 % (incomplete assembly)
+F19	present in alpha only
+F20	lost in gamma
+F21	fast-evolving single copy family (rate x 2.2)
+F22	single copy in every species
+F23	single copy in every species
+F24	single copy in every species
+F25	single copy in every species
+F26	single copy in every species

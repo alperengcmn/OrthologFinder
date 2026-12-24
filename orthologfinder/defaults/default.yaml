@@ -1,0 +1,73 @@
+# OrthologFinder default configuration.
+#
+# Every value here can be overridden with `--config my.yaml`; command line options
+# override both. These are pragmatic defaults, NOT biological standards: suitable
+# thresholds depend on divergence, assembly quality and the question being asked.
+
+preprocessing:
+  molecule: auto              # auto | dna | rna | protein
+  skip_invalid: false         # true: drop invalid records (reported) instead of stopping
+  species_from_filename: false  # true: use the file name when nothing else names the species
+  longest_isoform: false      # true: keep only the longest sequence per metadata gene_id
+
+search:
+  engine: auto                # auto | blast | builtin (exact pairwise, small data only)
+  evalue: 1.0e-5
+  min_identity: 30.0          # percent
+  min_query_coverage: 70.0    # percent of the query, union over HSPs
+  min_subject_coverage: 70.0  # percent of the subject, union over HSPs
+  max_target_seqs: 50
+  threads: 1
+  outfmt: 6                   # raw BLAST output kept on disk: 6 (tabular) or 7 (with comments)
+  blastn_task: blastn         # blastn | dc-megablast | megablast
+  soft_masking: true          # mask low complexity while seeding only
+  smith_waterman_traceback: true  # blastp only (-use_sw_tback)
+
+rbh:
+  method: rbh                 # rbh | rbh-only (skips the within-species searches)
+  tie_tolerance_bits: 0.0     # hits within this many bits of the best count as tied
+  high_min_identity: 40.0     # criteria for the "high" confidence category
+  high_min_coverage: 80.0
+  high_max_evalue: 1.0e-20
+  high_max_margin: 0.9        # second-best / best bit score must not exceed this
+
+alignment:
+  enabled: auto               # auto (when MAFFT is installed) | true | false
+  strategy: auto              # auto | linsi | ginsi | einsi
+  max_families: 200           # largest families first; skipped families are reported
+  max_sequences: 300          # families larger than this are not aligned
+  cluster_identity: 0.7       # identity cut-off for average-linkage clustering
+
+phylogeny:
+  enabled: auto               # auto (when FastTree is installed) | true | false
+  rooting: midpoint           # midpoint | as_given
+  min_support: 0.7            # below this local support a node is "unresolved"
+
+synteny:
+  enabled: auto               # auto (when GFF files are given) | true | false
+  window: 5                   # neighbours examined on each side
+  min_assessable: 2           # neighbours with sequences needed in both species
+  supported_score: 0.5
+  supported_min_shared: 2
+
+scoring:
+  weights:                    # relative; normalised over the evidence that exists
+    identity: 1.0
+    query_coverage: 1.0
+    subject_coverage: 1.0
+    evalue: 1.0
+    reciprocity: 2.0
+    alignment_quality: 1.0
+    phylogeny: 2.0
+    synteny: 2.0
+  evalue_cap: 50.0            # -log10(E) at which the E-value component saturates at 1
+  strong_band: 0.8
+  moderate_band: 0.6
+  sensitivity_perturbation: 0.5   # each weight is scaled by (1 - p) and (1 + p)
+  sensitivity_samples: 200        # random weight vectors
+  seed: 20260101
+
+visualization:
+  dpi: 300
+  max_labels: 40              # heatmaps with more rows drop their tick labels
+  max_network_nodes: 150

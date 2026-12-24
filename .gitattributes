@@ -1,0 +1,4 @@
+# The example data are compared byte by byte with the generator output.
+data/** -text
+*.gz binary
+*.png binary

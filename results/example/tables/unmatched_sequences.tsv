@@ -1,0 +1,5 @@
+species	sequence_id	no_best_hit_in
+Exemplum alpha	alp_F20	Exemplum gamma
+Exemplum alpha	alp_F19	Exemplum beta,Exemplum delta,Exemplum gamma
+Exemplum beta	bet_F20	Exemplum gamma
+Exemplum delta	del_F20	Exemplum gamma

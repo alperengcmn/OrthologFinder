@@ -1,0 +1,172 @@
+species_a	species_b	sequence_a	sequence_b	status	confidence	passes_thresholds	ties_a	ties_b	margin	forward_pident	forward_query_coverage	forward_subject_coverage	forward_evalue	forward_bitscore	reverse_pident	reverse_query_coverage	reverse_subject_coverage	reverse_evalue	reverse_bitscore	notes
+Exemplum alpha	Exemplum beta	alp_F01	bet_F01	reciprocal_unique	high	True	1	1		74.286	100	100	6.23e-153	419	74.286	100	100	6.49e-153	419	
+Exemplum alpha	Exemplum beta	alp_F02	bet_F02	reciprocal_unique	high	True	1	1		75	100	100	1.65e-127	351	75	100	100	1.72e-127	351	
+Exemplum alpha	Exemplum beta	alp_F13p1	bet_F13	not_reciprocal	not_rbh	True	1	1	0.964948	74.769	100	100	1.44e-170	468	74.769	100	100	1.52e-170	468	best hit of Exemplum alpha sequence only
+Exemplum alpha	Exemplum beta	alp_F13p2	bet_F13	reciprocal_unique	moderate	True	1	1	0.964948	76.615	100	100	2.38e-177	485	76.615	100	100	2.51e-177	485	close competitor (second/best bit score 0.96)
+Exemplum alpha	Exemplum beta	alp_F03	bet_F03	reciprocal_unique	high	True	1	1		82.867	100	100	2.95e-179	486	82.867	100	100	3.06e-179	486	
+Exemplum alpha	Exemplum beta	alp_F04	bet_F04	reciprocal_unique	high	True	1	1		75	100	100	3.16e-114	315	75	100	100	3.31e-114	315	
+Exemplum alpha	Exemplum beta	alp_F15a	bet_F15a	reciprocal_unique	high	True	1	1	0.339168	77.352	98.9655	98.951	2.14e-167	457	77.352	98.951	98.9655	2.22e-167	457	
+Exemplum alpha	Exemplum beta	alp_F05	bet_F05	reciprocal_unique	high	True	1	1		77.273	100	100	1.14e-175	479	77.273	100	100	1.2e-175	479	
+Exemplum alpha	Exemplum beta	alp_F06	bet_F06	reciprocal_unique	high	True	1	1		78.241	99.5392	99.5392	1.13e-125	345	78.241	99.5392	99.5392	1.19e-125	345	
+Exemplum alpha	Exemplum beta	alp_F16a	bet_F16b	reciprocal_unique	high	True	1	1		41.379	99.5	99.4949	1.22e-34	113	41.379	99.4949	99.5	1.27e-34	113	
+Exemplum alpha	Exemplum beta	alp_F07	bet_F07	reciprocal_unique	high	True	1	1		77.473	100	100	7.57e-101	280	77.473	100	100	7.95e-101	280	
+Exemplum alpha	Exemplum beta	alp_F08	bet_F08	reciprocal_unique	high	True	1	1		70.609	99.6429	99.6429	5.82e-146	402	70.609	99.6429	99.6429	6.11e-146	402	
+Exemplum alpha	Exemplum beta	alp_F14p1	bet_F14p1	not_reciprocal	not_rbh	True	1	2	0.983416	77.922	100	100	0	593	77.922	100	100	0	610	best hit of Exemplum beta sequence only
+Exemplum alpha	Exemplum beta	alp_F14p1	bet_F14p2	reciprocal_unique	moderate	True	1	1	0.995161	79.481	100	100	0	603	79.481	100	100	0	620	close competitor (second/best bit score 1.00)
+Exemplum alpha	Exemplum beta	alp_F14p2	bet_F14p1	not_reciprocal	not_rbh	True	1	2	0.998344	79.74	100	100	0	603	79.74	100	100	0	610	best hit of Exemplum beta sequence only
+Exemplum alpha	Exemplum beta	alp_F14p2	bet_F14p2	not_reciprocal	not_rbh	True	1	1	0.998344	80.779	100	100	0	604	80.779	100	100	0	617	best hit of Exemplum alpha sequence only
+Exemplum alpha	Exemplum beta	alp_F09	bet_F09	reciprocal_unique	high	True	1	1		78.474	99.7283	99.7283	0	581	78.474	99.7283	99.7283	0	581	
+Exemplum alpha	Exemplum beta	alp_F10	bet_F10	reciprocal_unique	high	True	1	1		72.364	99.6377	99.6377	2.58e-146	402	72.364	99.6377	99.6377	2.71e-146	402	
+Exemplum alpha	Exemplum beta	alp_F15b	bet_F15b	reciprocal_unique	high	True	1	1	0.360465	74.468	100	100	4.34e-157	430	74.468	100	100	4.56e-157	430	
+Exemplum alpha	Exemplum beta	alp_F11	bet_F11	reciprocal_unique	high	True	1	1		78.899	100	100	1.32e-129	355	78.899	100	100	1.39e-129	355	
+Exemplum alpha	Exemplum beta	alp_F12	bet_F12	reciprocal_unique	high	True	1	1		81.416	100	100	0	560	81.416	100	100	0	560	
+Exemplum alpha	Exemplum beta	alp_F17	bet_F17p1	reciprocal_tied	low	True	2	1		74.658	100	100	8.79e-157	430	74.658	100	100	9.23e-157	430	tied best hits (A side 2, B side 1); not resolved
+Exemplum alpha	Exemplum beta	alp_F17	bet_F17p2	reciprocal_tied	low	True	2	1		74.658	100	100	8.79e-157	430	74.658	100	100	9.23e-157	430	tied best hits (A side 2, B side 1); not resolved
+Exemplum alpha	Exemplum beta	alp_F18	bet_F18	reciprocal_unique	below_threshold	False	1	1		83.099	34.6341	100	7.33e-40	122	83.099	100	34.6341	2.67e-40	122	identity or coverage below the search thresholds
+Exemplum alpha	Exemplum beta	alp_F20	bet_F20	reciprocal_unique	high	True	1	1		75.358	100	100	0	541	75.358	100	100	0	541	
+Exemplum alpha	Exemplum beta	alp_F21	bet_F21	reciprocal_unique	high	True	1	1		71.814	100	100	0	572	71.814	100	100	0	586	
+Exemplum alpha	Exemplum beta	alp_F22	bet_F22	reciprocal_unique	high	True	1	1		78.974	100	100	0	628	78.974	100	100	0	628	
+Exemplum alpha	Exemplum beta	alp_F23	bet_F23	reciprocal_unique	high	True	1	1		74.599	100	100	0	569	74.599	100	100	0	569	
+Exemplum alpha	Exemplum beta	alp_F24	bet_F24	reciprocal_unique	high	True	1	1		73.984	100	100	0	566	73.984	100	100	0	566	
+Exemplum alpha	Exemplum beta	alp_F25	bet_F25	reciprocal_unique	high	True	1	1		75.113	100	100	3.17e-122	337	75.113	100	100	7.68e-117	323	
+Exemplum alpha	Exemplum beta	alp_F26	bet_F26	reciprocal_unique	high	True	1	1		77.899	100	100	5.11e-159	434	77.899	100	100	5.4e-159	434	
+Exemplum alpha	Exemplum delta	alp_F01	del_F01	reciprocal_unique	high	True	1	1		57.692	99.6429	99.6491	6.51e-106	300	57.692	99.6491	99.6429	7.26e-106	300	
+Exemplum alpha	Exemplum delta	alp_F02	del_F02	reciprocal_unique	high	True	1	1		51.082	99.569	99.569	2.51e-75	219	51.082	99.569	99.569	2.75e-75	219	
+Exemplum alpha	Exemplum delta	alp_F13p1	del_F13	not_reciprocal	not_rbh	True	1	1	0.951429	56.522	99.0769	99.0712	1.86e-117	333	56.522	99.0712	99.0769	2.02e-117	333	best hit of Exemplum alpha sequence only
+Exemplum alpha	Exemplum delta	alp_F13p2	del_F13	reciprocal_unique	moderate	True	1	1	0.951429	58.075	99.0769	99.0712	4.31e-124	350	58.075	99.0712	99.0769	4.69e-124	350	close competitor (second/best bit score 0.95)
+Exemplum alpha	Exemplum delta	alp_F03	del_F03	reciprocal_unique	high	True	1	1		60.14	100	100	1.64e-121	340	60.14	100	100	1.78e-121	340	
+Exemplum alpha	Exemplum delta	alp_F04	del_F04	reciprocal_unique	high	True	1	1		48.515	99.0196	99.0196	4.04e-65	191	48.515	99.0196	99.0196	4.43e-65	191	
+Exemplum alpha	Exemplum delta	alp_F15a	del_F15a	reciprocal_unique	high	True	1	1	0.534545	51.034	100	100	1.34e-95	275	51.034	100	100	1.41e-95	275	
+Exemplum alpha	Exemplum delta	alp_F05	del_F05	reciprocal_unique	high	True	1	1		54.045	100	100	4.24e-104	298	54.045	100	100	4.65e-104	298	
+Exemplum alpha	Exemplum delta	alp_F06	del_F06	reciprocal_unique	high	True	1	1		56.757	100	100	9.68e-83	237	56.757	100	100	1.09e-82	237	
+Exemplum alpha	Exemplum delta	alp_F16a	del_F16a	reciprocal_unique	high	True	1	1	0.556098	56.566	99	99	9.81e-71	205	56.566	99	99	1.07e-70	205	
+Exemplum alpha	Exemplum delta	alp_F16a	del_F16b	not_reciprocal	not_rbh	True	1	1	0.556098	41.5	99	98.9899	2.31e-35	114	41.5	98.9899	99	2.51e-35	114	best hit of Exemplum delta sequence only
+Exemplum alpha	Exemplum delta	alp_F07	del_F07	reciprocal_unique	high	True	1	1		53.297	100	100	1.73e-60	177	53.297	100	100	1.89e-60	177	
+Exemplum alpha	Exemplum delta	alp_F08	del_F08	reciprocal_unique	high	True	1	1		55.556	99.6429	99.6377	4.88e-102	290	55.556	99.6377	99.6429	5.27e-102	290	
+Exemplum alpha	Exemplum delta	alp_F14p1	del_F14	reciprocal_unique	moderate	True	1	1	0.978102	56.777	100	100	2.58e-146	411	56.777	100	100	2.88e-146	411	close competitor (second/best bit score 0.98)
+Exemplum alpha	Exemplum delta	alp_F14p2	del_F14	not_reciprocal	not_rbh	True	1	1	0.978102	57.801	100	100	4.66e-147	413	57.801	100	100	8.17e-143	402	best hit of Exemplum alpha sequence only
+Exemplum alpha	Exemplum delta	alp_F09	del_F09	reciprocal_unique	high	True	1	1		57.337	100	100	3.76e-141	397	57.337	100	100	4.12e-141	397	
+Exemplum alpha	Exemplum delta	alp_F10	del_F10	reciprocal_unique	high	True	1	1		55.596	100	100	6.38e-90	259	55.596	100	100	6.87e-90	259	
+Exemplum alpha	Exemplum delta	alp_F15b	del_F15b	reciprocal_unique	high	True	1	1	0.576471	55.914	98.9362	98.9362	5.39e-88	255	55.319	100	100	1.75e-98	282	
+Exemplum alpha	Exemplum delta	alp_F11	del_F11	reciprocal_unique	high	True	1	1		58.986	99.5413	99.5327	1.02e-87	249	58.986	99.5327	99.5413	1.1e-87	249	
+Exemplum alpha	Exemplum delta	alp_F12	del_F12	reciprocal_unique	high	True	1	1		59.701	98.8201	98.8201	9.66e-126	355	59.701	98.8201	98.8201	2.98e-132	372	
+Exemplum alpha	Exemplum delta	alp_F17	del_F17	reciprocal_unique	high	True	1	1		59.247	100	100	1.53e-114	323	59.247	100	100	1.68e-114	323	
+Exemplum alpha	Exemplum delta	alp_F18	del_F18	reciprocal_unique	high	True	1	1		57.561	100	100	5.82e-76	218	57.561	100	100	6.38e-76	218	
+Exemplum alpha	Exemplum delta	alp_F20	del_F20	reciprocal_unique	high	True	1	1		53.846	100	100	4.93e-121	344	53.846	100	100	5.41e-121	344	
+Exemplum alpha	Exemplum delta	alp_F21	del_F21	reciprocal_unique	high	True	1	1		41.289	99.5098	99.5227	5.35e-96	285	41.289	99.5227	99.5098	6.02e-96	285	
+Exemplum alpha	Exemplum delta	alp_F22	del_F22	reciprocal_unique	high	True	1	1		59.137	100	100	1.42e-142	402	59.137	100	100	2.53e-146	412	
+Exemplum alpha	Exemplum delta	alp_F23	del_F23	reciprocal_unique	high	True	1	1		55.615	100	100	1.64e-142	400	55.615	100	100	1.8e-142	400	
+Exemplum alpha	Exemplum delta	alp_F24	del_F24	reciprocal_unique	high	True	1	1		56.369	100	100	3.06e-140	394	56.369	100	100	3.33e-140	394	
+Exemplum alpha	Exemplum delta	alp_F25	del_F25	reciprocal_unique	high	True	1	1		58.447	99.095	99.095	1.55e-85	244	58.447	99.095	99.095	1.74e-77	224	
+Exemplum alpha	Exemplum delta	alp_F26	del_F26	reciprocal_unique	high	True	1	1		58.273	100	100	2.68e-108	306	58.273	100	100	2.98e-108	306	
+Exemplum alpha	Exemplum gamma	alp_F01	gam_F01	reciprocal_unique	high	True	1	1		67.143	100	100	4.28e-133	369	67.143	100	100	4.88e-133	369	
+Exemplum alpha	Exemplum gamma	alp_F02	gam_F02	reciprocal_unique	high	True	1	1		69.264	99.569	99.569	5.44e-117	325	69.264	99.569	99.569	6.25e-117	325	
+Exemplum alpha	Exemplum gamma	alp_F13p1	gam_F13	not_reciprocal	not_rbh	True	1	1	0.95962	64.615	100	100	2.05e-145	404	64.615	100	100	2.35e-145	404	best hit of Exemplum alpha sequence only
+Exemplum alpha	Exemplum gamma	alp_F13p2	gam_F13	reciprocal_unique	moderate	True	1	1	0.95962	66.154	100	100	4.69e-152	421	66.154	100	100	5.39e-152	421	close competitor (second/best bit score 0.96)
+Exemplum alpha	Exemplum gamma	alp_F03	gam_F03	reciprocal_unique	high	True	1	1		71.479	99.3007	99.2908	2.63e-153	421	71.479	99.2908	99.3007	2.98e-153	421	
+Exemplum alpha	Exemplum gamma	alp_F04	gam_F04	reciprocal_unique	high	True	1	1		57.843	100	100	5.83e-83	236	57.843	100	100	6.7e-83	236	
+Exemplum alpha	Exemplum gamma	alp_F15a	gam_F15a	reciprocal_unique	high	True	1	1	0.412256	62.414	100	100	6.24e-129	359	62.414	100	100	7.07e-129	359	
+Exemplum alpha	Exemplum gamma	alp_F05	gam_F05	reciprocal_unique	high	True	1	1		67.208	100	100	2.74e-144	400	67.208	100	100	3.15e-144	400	
+Exemplum alpha	Exemplum gamma	alp_F06	gam_F06	reciprocal_unique	high	True	1	1		71.296	99.5392	99.5392	1.29e-112	312	71.296	99.5392	99.5392	1.48e-112	312	
+Exemplum alpha	Exemplum gamma	alp_F16a	gam_F16a	reciprocal_unique	high	True	1	1	0.42126	65.657	99	99	4.21e-90	254	65.657	99	99	4.84e-90	254	
+Exemplum alpha	Exemplum gamma	alp_F16a	gam_F16b	not_reciprocal	not_rbh	True	1	1	0.42126	41	99	98.9796	1.19e-32	107	41	98.9796	99	1.34e-32	107	best hit of Exemplum gamma sequence only
+Exemplum alpha	Exemplum gamma	alp_F07	gam_F07	reciprocal_unique	high	True	1	1		68.681	100	100	1.33e-87	246	68.681	100	100	1.53e-87	246	
+Exemplum alpha	Exemplum gamma	alp_F08	gam_F08	reciprocal_unique	high	True	1	1		59.498	99.6429	99.6429	1.17e-113	320	59.498	99.6429	99.6429	1.35e-113	320	
+Exemplum alpha	Exemplum gamma	alp_F14p1	gam_F14	reciprocal_unique	moderate	True	1	1	0.992453	69.666	100	100	0	530	69.666	100	100	0	530	close competitor (second/best bit score 0.99)
+Exemplum alpha	Exemplum gamma	alp_F14p2	gam_F14	not_reciprocal	not_rbh	True	1	1	0.992453	70.694	100	100	0	538	70.694	100	100	0	526	best hit of Exemplum alpha sequence only
+Exemplum alpha	Exemplum gamma	alp_F09	gam_F09	reciprocal_unique	high	True	1	1		67.575	99.7283	99.7283	3.61e-171	473	67.575	99.7283	99.7283	5e-177	488	
+Exemplum alpha	Exemplum gamma	alp_F10	gam_F10	reciprocal_unique	high	True	1	1		64.26	100	100	3.66e-121	338	64.26	100	100	4.22e-121	338	
+Exemplum alpha	Exemplum gamma	alp_F15b	gam_F15b	reciprocal_unique	high	True	1	1	0.365432	72.695	100	100	3.88e-147	405	72.695	100	100	4.41e-147	405	
+Exemplum alpha	Exemplum gamma	alp_F11	gam_F11	reciprocal_unique	high	True	1	1		63.134	99.5413	99.537	1.35e-94	266	63.134	99.537	99.5413	1.54e-94	266	
+Exemplum alpha	Exemplum gamma	alp_F12	gam_F12	reciprocal_unique	high	True	1	1		66.372	100	100	1.62e-162	449	66.372	100	100	1.87e-162	449	
+Exemplum alpha	Exemplum gamma	alp_F17	gam_F17	reciprocal_unique	high	True	1	1		69.178	100	100	2.28e-141	391	69.178	100	100	2.62e-141	391	
+Exemplum alpha	Exemplum gamma	alp_F18	gam_F18	reciprocal_unique	high	True	1	1		67.805	100	100	3.38e-98	275	67.805	100	100	3.89e-98	275	
+Exemplum alpha	Exemplum gamma	alp_F21	gam_F21	reciprocal_unique	high	True	1	1		56.068	99.7549	99.7567	6.99e-153	430	56.068	99.7567	99.7549	8.1e-153	430	
+Exemplum alpha	Exemplum gamma	alp_F22	gam_F22	reciprocal_unique	high	True	1	1		68.718	100	100	0	521	68.718	100	100	0	521	
+Exemplum alpha	Exemplum gamma	alp_F23	gam_F23	reciprocal_unique	high	True	1	1		63.636	100	100	1.17e-167	464	63.636	100	100	1.33e-167	464	
+Exemplum alpha	Exemplum gamma	alp_F24	gam_F24	reciprocal_unique	high	True	1	1		62.06	100	100	1.13e-169	469	62.06	100	100	1.3e-169	469	
+Exemplum alpha	Exemplum gamma	alp_F25	gam_F25	reciprocal_unique	high	True	1	1		65.158	100	100	1.32e-98	277	64.706	100	100	4.36e-93	263	
+Exemplum alpha	Exemplum gamma	alp_F26	gam_F26	reciprocal_unique	high	True	1	1		69.145	98.1752	96.7626	8.96e-135	373	69.145	96.7626	98.1752	1.04e-134	373	
+Exemplum beta	Exemplum delta	bet_F01	del_F01	reciprocal_unique	high	True	1	1		55.282	99.6403	99.6491	9.63e-99	282	55.282	99.6491	99.6403	1.03e-98	282	
+Exemplum beta	Exemplum delta	bet_F02	del_F02	reciprocal_unique	high	True	1	1		54.978	99.5652	99.569	1.47e-80	232	54.978	99.569	99.5652	1.55e-80	232	
+Exemplum beta	Exemplum delta	bet_F13	del_F13	reciprocal_unique	high	True	1	1		54.799	99.3846	99.3808	7.92e-112	319	54.799	99.3808	99.3846	8.21e-112	319	
+Exemplum beta	Exemplum delta	bet_F03	del_F03	reciprocal_unique	high	True	1	1		61.348	100	100	3.71e-125	349	61.348	100	100	3.87e-125	349	
+Exemplum beta	Exemplum delta	bet_F04	del_F04	reciprocal_unique	high	True	1	1		49.51	100	100	2.15e-60	179	49.51	100	100	2.25e-60	179	
+Exemplum beta	Exemplum delta	bet_F15a	del_F15a	reciprocal_unique	high	True	1	1	0.552817	51.748	100	100	2.43e-99	284	51.748	100	100	2.47e-99	284	
+Exemplum beta	Exemplum delta	bet_F05	del_F05	reciprocal_unique	high	True	1	1		53.722	100	100	4.96e-105	300	53.722	100	100	5.17e-105	300	
+Exemplum beta	Exemplum delta	bet_F06	del_F06	reciprocal_unique	high	True	1	1		59.729	99.5392	99.5495	2.44e-83	238	59.729	99.5495	99.5392	2.61e-83	238	
+Exemplum beta	Exemplum delta	bet_F07	del_F07	reciprocal_unique	high	True	1	1		56.593	100	100	3.76e-67	194	56.593	100	100	3.9e-67	194	
+Exemplum beta	Exemplum delta	bet_F08	del_F08	reciprocal_unique	high	True	1	1		57.091	98.2143	98.1884	5.74e-105	298	57.091	98.1884	98.2143	5.9e-105	298	
+Exemplum beta	Exemplum delta	bet_F14p1	del_F14	reciprocal_unique	moderate	True	1	1	0.997442	56.01	100	100	3.74e-144	406	56.01	100	100	2.27e-138	391	close competitor (second/best bit score 1.00)
+Exemplum beta	Exemplum delta	bet_F14p2	del_F14	not_reciprocal	not_rbh	True	1	1	0.997442	56.777	100	100	1.27e-143	404	56.777	100	100	7.43e-138	390	best hit of Exemplum beta sequence only
+Exemplum beta	Exemplum delta	bet_F09	del_F09	reciprocal_unique	high	True	1	1		55.586	99.7283	99.7283	3.01e-134	379	55.586	99.7283	99.7283	3.14e-134	379	
+Exemplum beta	Exemplum delta	bet_F10	del_F10	reciprocal_unique	high	True	1	1		53.818	99.2754	99.262	3.75e-91	262	53.818	99.262	99.2754	3.84e-91	262	
+Exemplum beta	Exemplum delta	bet_F15b	del_F15b	reciprocal_unique	high	True	1	1	0.633065	53.405	98.9362	98.9362	4.03e-85	248	53.405	98.9362	98.9362	1.15e-94	272	
+Exemplum beta	Exemplum delta	bet_F11	del_F11	reciprocal_unique	high	True	1	1		62.673	99.5413	99.5327	1.34e-92	261	62.673	99.5327	99.5413	1.37e-92	261	
+Exemplum beta	Exemplum delta	bet_F12	del_F12	reciprocal_unique	high	True	1	1		58.507	98.8201	98.8201	3.1e-125	354	58.507	98.8201	98.8201	8.01e-131	368	
+Exemplum beta	Exemplum delta	bet_F17p1	del_F17	reciprocal_tied	low	True	1	2		59.589	100	100	4.86e-117	330	59.589	100	100	5.07e-117	330	tied best hits (A side 1, B side 2); not resolved
+Exemplum beta	Exemplum delta	bet_F17p2	del_F17	reciprocal_tied	low	True	1	2		59.589	100	100	4.86e-117	330	59.589	100	100	5.07e-117	330	tied best hits (A side 1, B side 2); not resolved
+Exemplum beta	Exemplum delta	bet_F18	del_F18	reciprocal_unique	below_threshold	False	1	1		57.746	100	34.6341	1.69e-22	76.6	57.746	34.6341	100	5.1e-22	76.6	identity or coverage below the search thresholds
+Exemplum beta	Exemplum delta	bet_F20	del_F20	reciprocal_unique	high	True	1	1		54.131	100	100	5.05e-126	357	54.131	100	100	5.26e-126	357	
+Exemplum beta	Exemplum delta	bet_F16b	del_F16a	not_reciprocal	not_rbh	True	1	1	0.504854	38.614	98.9899	99	2.15e-31	104	38.614	99	98.9899	2.26e-31	104	best hit of Exemplum delta sequence only
+Exemplum beta	Exemplum delta	bet_F16b	del_F16b	reciprocal_unique	high	True	1	1	0.504854	56	100	100	2.18e-71	206	56	100	100	2.27e-71	206	
+Exemplum beta	Exemplum delta	bet_F21	del_F21	reciprocal_unique	high	True	1	1		40.811	99.5098	99.5227	2.25e-89	268	40.811	99.5227	99.5098	5.46e-87	262	
+Exemplum beta	Exemplum delta	bet_F22	del_F22	reciprocal_unique	high	True	1	1		60.152	100	100	1.8e-146	412	60.152	100	100	1.59e-150	422	
+Exemplum beta	Exemplum delta	bet_F23	del_F23	reciprocal_unique	high	True	1	1		55.615	100	100	2.68e-139	392	55.615	100	100	2.8e-139	392	
+Exemplum beta	Exemplum delta	bet_F24	del_F24	reciprocal_unique	high	True	1	1		59.079	100	100	5.07e-150	419	59.079	100	100	5.25e-150	419	
+Exemplum beta	Exemplum delta	bet_F25	del_F25	reciprocal_unique	high	True	1	1		58.685	96.3801	96.3801	9.44e-83	237	58.685	96.3801	96.3801	9.85e-83	237	
+Exemplum beta	Exemplum delta	bet_F26	del_F26	reciprocal_unique	high	True	1	1		56.835	100	100	3.65e-106	301	56.835	100	100	3.83e-106	301	
+Exemplum beta	Exemplum gamma	bet_F01	gam_F01	reciprocal_unique	high	True	1	1		66.906	100	100	2.16e-130	362	66.906	100	100	2.36e-130	362	
+Exemplum beta	Exemplum gamma	bet_F02	gam_F02	reciprocal_unique	high	True	1	1		71.552	100	100	4.14e-118	327	71.552	100	100	4.57e-118	327	
+Exemplum beta	Exemplum gamma	bet_F13	gam_F13	reciprocal_unique	high	True	1	1		64.615	100	100	5.27e-146	405	64.615	100	100	5.77e-146	405	
+Exemplum beta	Exemplum gamma	bet_F03	gam_F03	reciprocal_unique	high	True	1	1		74.733	99.6454	99.6454	6.46e-160	437	74.733	99.6454	99.6454	7.06e-160	437	
+Exemplum beta	Exemplum gamma	bet_F04	gam_F04	reciprocal_unique	high	True	1	1		61.275	100	100	1.88e-86	245	61.275	100	100	2.06e-86	245	
+Exemplum beta	Exemplum gamma	bet_F15a	gam_F15a	reciprocal_unique	high	True	1	1	0.433511	65.385	100	100	1e-135	376	65.385	100	100	1.1e-135	376	
+Exemplum beta	Exemplum gamma	bet_F05	gam_F05	reciprocal_unique	high	True	1	1		64.935	100	100	7.87e-141	391	64.935	100	100	8.61e-141	391	
+Exemplum beta	Exemplum gamma	bet_F06	gam_F06	reciprocal_unique	high	True	1	1		72.35	100	100	1.52e-112	312	72.35	100	100	1.67e-112	312	
+Exemplum beta	Exemplum gamma	bet_F07	gam_F07	reciprocal_unique	high	True	1	1		73.077	100	100	2.48e-95	266	73.077	100	100	2.71e-95	266	
+Exemplum beta	Exemplum gamma	bet_F08	gam_F08	reciprocal_unique	high	True	1	1		61.071	100	100	7.57e-121	338	61.071	100	100	8.28e-121	338	
+Exemplum beta	Exemplum gamma	bet_F14p1	gam_F14	not_reciprocal	not_rbh	True	1	1	0.984064	68.123	100	100	0	509	68.123	100	100	9.13e-179	494	best hit of Exemplum beta sequence only
+Exemplum beta	Exemplum gamma	bet_F14p2	gam_F14	reciprocal_unique	moderate	True	1	1	0.984064	69.666	100	100	0	517	69.666	100	100	0	502	close competitor (second/best bit score 0.98)
+Exemplum beta	Exemplum gamma	bet_F09	gam_F09	reciprocal_unique	high	True	1	1		66.485	99.7283	99.7283	5.17e-161	447	66.485	99.7283	99.7283	3.4e-168	465	
+Exemplum beta	Exemplum gamma	bet_F10	gam_F10	reciprocal_unique	high	True	1	1		64.13	99.6377	99.639	1.81e-122	342	64.13	99.639	99.6377	1.99e-122	342	
+Exemplum beta	Exemplum gamma	bet_F15b	gam_F15b	reciprocal_unique	high	True	1	1	0.406484	70.567	100	100	1.26e-145	401	70.567	100	100	1.37e-145	401	
+Exemplum beta	Exemplum gamma	bet_F11	gam_F11	reciprocal_unique	high	True	1	1		65.899	99.5413	99.537	2.94e-98	276	65.899	99.537	99.5413	3.18e-98	276	
+Exemplum beta	Exemplum gamma	bet_F12	gam_F12	reciprocal_unique	high	True	1	1		66.962	100	100	1.66e-166	459	66.962	100	100	1.81e-166	459	
+Exemplum beta	Exemplum gamma	bet_F17p1	gam_F17	reciprocal_tied	low	True	1	2		67.466	100	100	4.07e-141	390	67.466	100	100	4.45e-141	390	tied best hits (A side 1, B side 2); not resolved
+Exemplum beta	Exemplum gamma	bet_F17p2	gam_F17	reciprocal_tied	low	True	1	2		67.466	100	100	4.07e-141	390	67.466	100	100	4.45e-141	390	tied best hits (A side 1, B side 2); not resolved
+Exemplum beta	Exemplum gamma	bet_F18	gam_F18	reciprocal_unique	below_threshold	False	1	1		71.831	100	34.6341	1.17e-31	100	71.831	34.6341	100	3.69e-31	100	identity or coverage below the search thresholds
+Exemplum beta	Exemplum gamma	bet_F16b	gam_F16a	not_reciprocal	not_rbh	True	1	1	0.422925	41.089	98.9899	99	1.31e-32	107	41.089	99	98.9899	1.44e-32	107	best hit of Exemplum gamma sequence only
+Exemplum beta	Exemplum gamma	bet_F16b	gam_F16b	reciprocal_unique	high	True	1	1	0.422925	65.816	98.9899	98.9796	8e-90	253	65.816	98.9796	98.9899	8.66e-90	253	
+Exemplum beta	Exemplum gamma	bet_F21	gam_F21	reciprocal_unique	high	True	1	1		54.612	99.7549	99.7567	1.23e-145	411	54.612	99.7567	99.7549	7.47e-144	407	
+Exemplum beta	Exemplum gamma	bet_F22	gam_F22	reciprocal_unique	high	True	1	1		68.462	100	100	0	530	68.462	100	100	0	530	
+Exemplum beta	Exemplum gamma	bet_F23	gam_F23	reciprocal_unique	high	True	1	1		63.369	100	100	4.61e-163	452	63.369	100	100	4.99e-163	452	
+Exemplum beta	Exemplum gamma	bet_F24	gam_F24	reciprocal_unique	high	True	1	1		63.957	100	100	4.26e-170	470	63.957	100	100	4.66e-170	470	
+Exemplum beta	Exemplum gamma	bet_F25	gam_F25	reciprocal_unique	high	True	1	1		64.22	98.6425	98.6175	4.1e-92	261	64.22	98.6175	98.6425	4.41e-92	261	
+Exemplum beta	Exemplum gamma	bet_F26	gam_F26	reciprocal_unique	high	True	1	1		67.266	100	100	1e-132	368	67.266	100	100	1.1e-132	368	
+Exemplum delta	Exemplum gamma	del_F01	gam_F01	reciprocal_unique	high	True	1	1		53.873	99.6491	99.6403	4.72e-97	278	53.873	99.6403	99.6491	4.83e-97	278	
+Exemplum delta	Exemplum gamma	del_F02	gam_F02	reciprocal_unique	high	True	1	1		56.71	99.569	99.569	8.47e-83	238	56.71	99.569	99.569	8.88e-83	238	
+Exemplum delta	Exemplum gamma	del_F13	gam_F13	reciprocal_unique	high	True	1	1		55.14	98.7616	98.7692	9.67e-113	321	55.14	98.7692	98.7616	1.02e-112	321	
+Exemplum delta	Exemplum gamma	del_F03	gam_F03	reciprocal_unique	high	True	1	1		61.566	99.6454	99.6454	2.52e-125	350	61.566	99.6454	99.6454	2.65e-125	350	
+Exemplum delta	Exemplum gamma	del_F04	gam_F04	reciprocal_unique	high	True	1	1		49.51	100	100	4.8e-62	183	49.51	100	100	5.03e-62	183	
+Exemplum delta	Exemplum gamma	del_F15a	gam_F15a	reciprocal_unique	high	True	1	1	0.528986	52.448	100	100	3.67e-96	276	52.448	100	100	3.94e-96	276	
+Exemplum delta	Exemplum gamma	del_F05	gam_F05	reciprocal_unique	high	True	1	1		55.987	100	100	8.72e-111	315	55.987	100	100	9.14e-111	315	
+Exemplum delta	Exemplum gamma	del_F06	gam_F06	reciprocal_unique	high	True	1	1		57.919	99.5495	99.5392	3.26e-79	228	57.919	99.5392	99.5495	3.34e-79	228	
+Exemplum delta	Exemplum gamma	del_F16a	gam_F16a	reciprocal_unique	high	True	1	1	0.578199	57.071	99	99	2.18e-73	211	57.071	99	99	2.29e-73	211	
+Exemplum delta	Exemplum gamma	del_F07	gam_F07	reciprocal_unique	high	True	1	1		61.538	100	100	1.82e-74	213	61.538	100	100	1.92e-74	213	
+Exemplum delta	Exemplum gamma	del_F08	gam_F08	reciprocal_unique	high	True	1	1		57.5	100	100	1.59e-107	304	57.5	100	100	1.69e-107	304	
+Exemplum delta	Exemplum gamma	del_F14	gam_F14	reciprocal_unique	high	True	1	1		58.524	100	100	4.8e-152	426	58.524	100	100	5.01e-152	426	
+Exemplum delta	Exemplum gamma	del_F09	gam_F09	reciprocal_unique	high	True	1	1		53.134	99.7283	99.7283	1.15e-119	342	53.134	99.7283	99.7283	1.38e-124	355	
+Exemplum delta	Exemplum gamma	del_F10	gam_F10	reciprocal_unique	high	True	1	1		56	99.262	99.278	6.62e-96	275	56	99.278	99.262	7.09e-96	275	
+Exemplum delta	Exemplum gamma	del_F15b	gam_F15b	reciprocal_unique	high	True	1	1	0.594982	53.546	100	100	2.13e-97	279	53.546	100	100	1.04e-89	259	
+Exemplum delta	Exemplum gamma	del_F11	gam_F11	reciprocal_unique	high	True	1	1		60.092	100	100	4e-87	248	60.092	100	100	4.23e-87	248	
+Exemplum delta	Exemplum gamma	del_F12	gam_F12	reciprocal_unique	high	True	1	1		56.587	98.5251	98.5251	7.17e-129	363	56.587	98.5251	98.5251	4.68e-122	346	
+Exemplum delta	Exemplum gamma	del_F17	gam_F17	reciprocal_unique	high	True	1	1		59.932	100	100	9.15e-115	324	59.932	100	100	9.6e-115	324	
+Exemplum delta	Exemplum gamma	del_F18	gam_F18	reciprocal_unique	high	True	1	1		55.122	100	100	1.02e-74	215	55.122	100	100	1.07e-74	215	
+Exemplum delta	Exemplum gamma	del_F16b	gam_F16b	reciprocal_unique	high	True	1	1	0.559633	59.898	99.4949	99.4898	8.79e-76	218	59.898	99.4898	99.4949	9.13e-76	218	
+Exemplum delta	Exemplum gamma	del_F21	gam_F21	reciprocal_unique	high	True	1	1		42.446	99.5227	99.5134	1.35e-101	299	42.446	99.5134	99.5227	1.39e-101	299	
+Exemplum delta	Exemplum gamma	del_F22	gam_F22	reciprocal_unique	high	True	1	1		57.107	100	100	7.02e-141	398	57.107	100	100	5.7e-139	393	
+Exemplum delta	Exemplum gamma	del_F23	gam_F23	reciprocal_unique	high	True	1	1		55.615	100	100	1.82e-133	377	55.615	100	100	1.89e-133	377	
+Exemplum delta	Exemplum gamma	del_F24	gam_F24	reciprocal_unique	high	True	1	1		57.453	100	100	2.89e-138	389	57.453	100	100	3.06e-138	389	
+Exemplum delta	Exemplum gamma	del_F25	gam_F25	reciprocal_unique	high	True	1	1		62.385	98.6425	98.6175	8.68e-88	249	62.385	98.6175	98.6425	8.94e-88	249	
+Exemplum delta	Exemplum gamma	del_F26	gam_F26	reciprocal_unique	high	True	1	1		55.396	100	100	3.12e-105	298	55.396	100	100	3.27e-105	298	

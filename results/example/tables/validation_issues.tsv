@@ -1,0 +1,3 @@
+severity	code	message	sequence_id	source_file	key
+info	molecule_detected	molecule type detected as protein			
+warning	duplicate_sequence	identical sequences in Exemplum beta: bet_F17p1, bet_F17p2 (these produce tied best hits)	bet_F17p1	beta.faa	

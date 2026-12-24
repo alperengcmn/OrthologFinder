@@ -1,0 +1,11 @@
+species	seq_a	seq_b	pident	coverage_a	coverage_b	evalue	bitscore	category	relative_to
+Exemplum alpha	alp_F13p1	alp_F13p2	92	100	100	0	610	in_paralog_candidate	Exemplum beta,Exemplum delta,Exemplum gamma
+Exemplum alpha	alp_F15a	alp_F15b	35.889	98.9655	98.9362	1.15e-39	131	out_paralog_candidate	Exemplum beta,Exemplum delta,Exemplum gamma
+Exemplum alpha	alp_F14p1	alp_F14p2	92.468	100	100	0	738	in_paralog_candidate	Exemplum beta,Exemplum delta,Exemplum gamma
+Exemplum beta	bet_F15a	bet_F15b	38.869	98.951	98.9362	2.39e-52	164	out_paralog_candidate	Exemplum alpha,Exemplum delta,Exemplum gamma
+Exemplum beta	bet_F14p1	bet_F14p2	88.312	100	100	0	668	in_paralog_candidate	Exemplum alpha,Exemplum delta,Exemplum gamma
+Exemplum beta	bet_F17p1	bet_F17p2	100	100	100	0	608	in_paralog_candidate	Exemplum alpha,Exemplum delta,Exemplum gamma
+Exemplum delta	del_F15a	del_F15b	35.336	100	100	8.54e-41	134	out_paralog_candidate	Exemplum alpha,Exemplum beta,Exemplum gamma
+Exemplum delta	del_F16a	del_F16b	41	99	98.9899	1.99e-38	122	out_paralog_candidate	Exemplum gamma
+Exemplum gamma	gam_F15a	gam_F15b	36.17	97.2028	97.1326	1.49e-45	146	out_paralog_candidate	Exemplum alpha,Exemplum beta,Exemplum delta
+Exemplum gamma	gam_F16a	gam_F16b	41.5	99	98.9796	1.86e-33	109	out_paralog_candidate	Exemplum delta

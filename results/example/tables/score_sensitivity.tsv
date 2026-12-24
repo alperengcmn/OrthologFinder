@@ -1,0 +1,19 @@
+scenario	spearman	max_abs_change	band_change_percent
+identity x 0.5	0.984699	0.0282238	0
+identity x 1.5	0.987782	0.0252529	0
+query_coverage x 0.5	0.999837	0.0212656	0
+query_coverage x 1.5	0.999706	0.0194164	0.609756
+subject_coverage x 0.5	0.99982	0.0212632	0
+subject_coverage x 1.5	0.999706	0.0194142	0.609756
+evalue x 0.5	0.999875	0.0156217	0
+evalue x 1.5	0.999853	0.0139773	0.609756
+reciprocity x 0.5	0.997301	0.0795245	6.09756
+reciprocity x 1.5	0.999075	0.0662704	0
+alignment_quality x 0.5	0.999483	0.0191694	0
+alignment_quality x 1.5	0.999543	0.0175025	0.609756
+phylogeny x 0.5	0.996061	0.0548422	0.609756
+phylogeny x 1.5	0.997157	0.0457018	1.21951
+synteny x 0.5	0.957093	0.0934829	2.43902
+synteny x 1.5	0.991299	0.0747863	1.21951
+random weights (n=200), median	0.849792	0.177987	7.92683
+random weights (n=200), worst	0.0958653	0.488925	79.2683

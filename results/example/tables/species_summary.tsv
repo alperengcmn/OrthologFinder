@@ -1,0 +1,5 @@
+species	n_sequences	total_residues	length_min	length_q1	length_median	length_mean	length_q3	length_max	ambiguous_percent	assigned_from
+Exemplum alpha	29	8492	182	228	286	292.83	349	408	0	metadata (file)
+Exemplum beta	28	8083	71	227.75	284	288.68	353.75	408	0	metadata (file)
+Exemplum delta	27	7749	181	221.5	282	287	344	419	0	metadata (file)
+Exemplum gamma	26	7390	182	217	279.5	284.23	335.5	411	0	metadata (file)

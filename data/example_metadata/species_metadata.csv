@@ -1,0 +1,5 @@
+file,species,gff,note
+alpha.faa,Exemplum alpha,alpha.gff3,"synthetic, not a real organism"
+beta.faa,Exemplum beta,beta.gff3,"synthetic, not a real organism"
+gamma.faa,Exemplum gamma,gamma.gff3,"synthetic, not a real organism"
+delta.faa,Exemplum delta,delta.gff3,"synthetic, not a real organism"

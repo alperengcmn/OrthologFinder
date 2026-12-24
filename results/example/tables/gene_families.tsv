@@ -1,0 +1,26 @@
+family_id	n_members	Exemplum alpha	Exemplum beta	Exemplum delta	Exemplum gamma	members
+FAM00001	8	2	2	2	2	alp_F15a|Exemplum_alpha,alp_F15b|Exemplum_alpha,bet_F15a|Exemplum_beta,bet_F15b|Exemplum_beta,del_F15a|Exemplum_delta,del_F15b|Exemplum_delta,gam_F15a|Exemplum_gamma,gam_F15b|Exemplum_gamma
+FAM00002	6	1	1	2	2	alp_F16a|Exemplum_alpha,bet_F16b|Exemplum_beta,del_F16a|Exemplum_delta,del_F16b|Exemplum_delta,gam_F16a|Exemplum_gamma,gam_F16b|Exemplum_gamma
+FAM00003	6	2	2	1	1	alp_F14p1|Exemplum_alpha,alp_F14p2|Exemplum_alpha,bet_F14p1|Exemplum_beta,bet_F14p2|Exemplum_beta,del_F14|Exemplum_delta,gam_F14|Exemplum_gamma
+FAM00004	5	2	1	1	1	alp_F13p1|Exemplum_alpha,alp_F13p2|Exemplum_alpha,bet_F13|Exemplum_beta,del_F13|Exemplum_delta,gam_F13|Exemplum_gamma
+FAM00005	5	1	2	1	1	alp_F17|Exemplum_alpha,bet_F17p1|Exemplum_beta,bet_F17p2|Exemplum_beta,del_F17|Exemplum_delta,gam_F17|Exemplum_gamma
+FAM00006	4	1	1	1	1	alp_F01|Exemplum_alpha,bet_F01|Exemplum_beta,del_F01|Exemplum_delta,gam_F01|Exemplum_gamma
+FAM00007	4	1	1	1	1	alp_F02|Exemplum_alpha,bet_F02|Exemplum_beta,del_F02|Exemplum_delta,gam_F02|Exemplum_gamma
+FAM00008	4	1	1	1	1	alp_F03|Exemplum_alpha,bet_F03|Exemplum_beta,del_F03|Exemplum_delta,gam_F03|Exemplum_gamma
+FAM00009	4	1	1	1	1	alp_F04|Exemplum_alpha,bet_F04|Exemplum_beta,del_F04|Exemplum_delta,gam_F04|Exemplum_gamma
+FAM00010	4	1	1	1	1	alp_F05|Exemplum_alpha,bet_F05|Exemplum_beta,del_F05|Exemplum_delta,gam_F05|Exemplum_gamma
+FAM00011	4	1	1	1	1	alp_F06|Exemplum_alpha,bet_F06|Exemplum_beta,del_F06|Exemplum_delta,gam_F06|Exemplum_gamma
+FAM00012	4	1	1	1	1	alp_F07|Exemplum_alpha,bet_F07|Exemplum_beta,del_F07|Exemplum_delta,gam_F07|Exemplum_gamma
+FAM00013	4	1	1	1	1	alp_F08|Exemplum_alpha,bet_F08|Exemplum_beta,del_F08|Exemplum_delta,gam_F08|Exemplum_gamma
+FAM00014	4	1	1	1	1	alp_F09|Exemplum_alpha,bet_F09|Exemplum_beta,del_F09|Exemplum_delta,gam_F09|Exemplum_gamma
+FAM00015	4	1	1	1	1	alp_F10|Exemplum_alpha,bet_F10|Exemplum_beta,del_F10|Exemplum_delta,gam_F10|Exemplum_gamma
+FAM00016	4	1	1	1	1	alp_F11|Exemplum_alpha,bet_F11|Exemplum_beta,del_F11|Exemplum_delta,gam_F11|Exemplum_gamma
+FAM00017	4	1	1	1	1	alp_F12|Exemplum_alpha,bet_F12|Exemplum_beta,del_F12|Exemplum_delta,gam_F12|Exemplum_gamma
+FAM00018	4	1	1	1	1	alp_F21|Exemplum_alpha,bet_F21|Exemplum_beta,del_F21|Exemplum_delta,gam_F21|Exemplum_gamma
+FAM00019	4	1	1	1	1	alp_F22|Exemplum_alpha,bet_F22|Exemplum_beta,del_F22|Exemplum_delta,gam_F22|Exemplum_gamma
+FAM00020	4	1	1	1	1	alp_F23|Exemplum_alpha,bet_F23|Exemplum_beta,del_F23|Exemplum_delta,gam_F23|Exemplum_gamma
+FAM00021	4	1	1	1	1	alp_F24|Exemplum_alpha,bet_F24|Exemplum_beta,del_F24|Exemplum_delta,gam_F24|Exemplum_gamma
+FAM00022	4	1	1	1	1	alp_F25|Exemplum_alpha,bet_F25|Exemplum_beta,del_F25|Exemplum_delta,gam_F25|Exemplum_gamma
+FAM00023	4	1	1	1	1	alp_F26|Exemplum_alpha,bet_F26|Exemplum_beta,del_F26|Exemplum_delta,gam_F26|Exemplum_gamma
+FAM00024	3	1	0	1	1	alp_F18|Exemplum_alpha,del_F18|Exemplum_delta,gam_F18|Exemplum_gamma
+FAM00025	3	1	1	1	0	alp_F20|Exemplum_alpha,bet_F20|Exemplum_beta,del_F20|Exemplum_delta
